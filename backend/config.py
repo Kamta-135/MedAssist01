@@ -42,8 +42,8 @@ class Settings(BaseSettings):
     CHROMA_COLLECTION_NAME: str = "medical_reports"
 
     # Voice
-    STT_PROVIDER: Literal["openai_whisper", "local_whisper"] = "openai_whisper"
-    TTS_PROVIDER: Literal["openai_tts", "local"] = "openai_tts"
+    STT_PROVIDER: str = "openai_whisper"
+    TTS_PROVIDER: str = "openai_tts"
     OPENAI_TTS_MODEL: str = "tts-1"
     OPENAI_TTS_VOICE: str = "alloy"
 
