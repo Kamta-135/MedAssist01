@@ -27,7 +27,7 @@ class Settings(BaseSettings):
     REFRESH_TOKEN_EXPIRE_DAYS: int = 7
 
     # LLM provider switch
-    LLM_PROVIDER: Literal["openai", "gemini"] = "openai"
+    LLM_PROVIDER: str = "openai"
 
     OPENAI_API_KEY: str = ""
     OPENAI_CHAT_MODEL: str = "gpt-4o-mini"
@@ -48,7 +48,7 @@ class Settings(BaseSettings):
     OPENAI_TTS_VOICE: str = "alloy"
 
     # Storage
-    STORAGE_BACKEND: Literal["local", "s3"] = "local"
+    STORAGE_BACKEND: str = "local"
     LOCAL_STORAGE_DIR: str = "/app/storage/reports"
     MAX_UPLOAD_SIZE_MB: int = 20
 
